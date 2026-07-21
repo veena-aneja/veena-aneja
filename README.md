@@ -1,10 +1,12 @@
 <h1 align="center">Hi 👋, I'm Veena Aneja</h1>
 
-<h3 align="center">Full Stack Developer | MERN Stack Developer</h3>
-
 <p align="center">
-Building responsive, scalable and user-friendly web applications using the MERN Stack.
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3000&pause=1000&color=0A66C2&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Developer;Always+Learning+New+Technologies" />
 </p>
+
+<h3 align="center">
+Passionate about building responsive and scalable web applications using the MERN Stack.
+</h3>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/veena-aneja/">
@@ -21,8 +23,8 @@ Building responsive, scalable and user-friendly web applications using the MERN 
 # 👩‍💻 About Me
 
 - 💻 Full Stack Developer (MERN Stack)
-- 🌱 Currently learning advanced backend development.
-- 🚀 Passionate about building real-world applications.
+- 🌱 Currently strengthening my React.js, Node.js and Backend Development skills.
+- 🚀 Passionate about creating responsive and user-friendly web applications.
 - 🤝 Open to Internship & Full-Time Opportunities.
 - 📍 Panipat, Haryana, India
 
@@ -41,26 +43,36 @@ Building responsive, scalable and user-friendly web applications using the MERN 
 # 🚀 Featured Projects
 
 ### 🎬 Netflix Clone
-Responsive movie streaming application built with React.js and TMDB API.
 
-🔗 Repository:
-https://github.com/veena-aneja/netflix-clone
+Responsive movie streaming application built using **React.js** and **TMDB API**.
+
+🔗 https://github.com/veena-aneja/netflix-clone
 
 ---
 
 ### 🤖 Gemini Clone
-AI chatbot interface inspired by Google Gemini.
 
-🔗 Repository:
-https://github.com/veena-aneja/Gemini-clone
+AI chatbot interface inspired by **Google Gemini**.
+
+🔗 https://github.com/veena-aneja/Gemini-clone
 
 ---
 
 ### 🎨 AI Image Generator
-AI-powered image generation application built using React.
 
-🔗 Repository:
-https://github.com/veena-aneja/ai-image-generator
+AI-powered image generation application built with **React.js**.
+
+🔗 https://github.com/veena-aneja/ai-image-generator
+
+---
+
+# 💼 Currently Learning
+
+- Advanced React.js
+- Node.js & Express.js
+- MongoDB
+- REST APIs
+- Git & GitHub
 
 ---
 
